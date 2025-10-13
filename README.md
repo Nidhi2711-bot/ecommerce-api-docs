@@ -2,7 +2,7 @@
 
 > **Professional REST API Documentation for Interview Showcase**
 
-A comprehensive, production-ready API documentation suite for a modern ecommerce platform. This project demonstrates expertise in API design, documentation standard### Performance & Scaling
+A comprehensive, production-ready API documentation suite for a modern ecommerce platform. This project demonstrates expertise in API design, documentation standard, Performance & Scaling
 
 ### Optimization Features
 
